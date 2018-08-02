@@ -4,8 +4,8 @@
 * Is the non-TUN-based Linux networking code still relevant? I think there's lots of duplicate code in `life-support/network*`.
 * Intercept and answer time/daytime UDP packets from Genera so user doesn't need to set up inetd
 * Intercept NFSv2 packets from Genera, do a built-in NFS server. NFSv2 is not that complex:
-  * RFC 1057: RPC: Remote Procedure Call Protocol Specification Version 2 (1988)
-  * RFC 1094: NFS: Network File System Protocol Specification (1989)
+  * [RFC 1057 - RPC: Remote Procedure Call Protocol Specification Version 2](https://tools.ietf.org/html/rfc1057) (1988)
+  * [RFC 1094 - NFS: Network File System Protocol Specification](https://tools.ietf.org/html/rfc1094) (1989)
 * The codebase is full of unportable and generally dodgy stuff:
   * way too much `#ifdef`...
   * `printf()` family functions called in random places, consolidate into a unified debug API
