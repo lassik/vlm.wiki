@@ -8,6 +8,7 @@
   * RFC 1094: NFS: Network File System Protocol Specification (1989)
 * The codebase is full of unportable and generally dodgy stuff:
   * way too much `#ifdef`...
+  * `printf()` family functions called in random places, consolidate into a unified debug API
   * `mprotect()`
   * `mmap()`
   * pthreads, luckily almost exclusively in `life-support/`
