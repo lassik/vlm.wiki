@@ -1,6 +1,7 @@
 # TODO
 
 * Runnable as non-root user on Linux
+* Is the non-TUN-based Linux networking code still relevant? I think there's lots of duplicate code in `life-support/network*`.
 * Intercept and answer time/daytime UDP packets from Genera so user doesn't need to set up inetd
 * Intercept NFSv2 packets from Genera, do a built-in NFS server. NFSv2 is not that complex:
   * RFC 1057: RPC: Remote Procedure Call Protocol Specification Version 2 (1988)
