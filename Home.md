@@ -1,0 +1,14 @@
+# TODO
+
+* Runnable as non-root user on Linux
+* Intercept and answer time/daytime UDP packets from Genera so user doesn't need to set up inetd
+* Intercept NFSv2 packets from Genera, do a built-in NFS server. NFSv2 is not that complex:
+  * RFC 1057: RPC: Remote Procedure Call Protocol Specification Version 2 (1988)
+  * RFC 1094: NFS: Network File System Protocol Specification (1989)
+* The codebase is full of unportable and generally dodgy stuff:
+  * `mprotect()`
+  * `mmap()`
+  * pthreads, luckily almost exclusively in `life-support/`
+* Figure out what code is obsolete and remove it. Does anyone own a DEC Alpha anymore?
+* Figure out what all the Lisp bootstrap code does and can we still run it on modern Common Lisp implementations.
+* Currently we just `make genera`. Find out what `make minima` and `make iverify` are for. Probably bootstrap/debug?
