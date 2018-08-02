@@ -7,6 +7,7 @@
   * RFC 1057: RPC: Remote Procedure Call Protocol Specification Version 2 (1988)
   * RFC 1094: NFS: Network File System Protocol Specification (1989)
 * The codebase is full of unportable and generally dodgy stuff:
+  * way too much `#ifdef`...
   * `mprotect()`
   * `mmap()`
   * pthreads, luckily almost exclusively in `life-support/`
